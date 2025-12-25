@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>to my baba</title>
+    <link rel="icon" href="greenheart.ico" type="image/x-icon"/>
+    <link rel="stylesheet" href="style.css"/>
+
+    <style>
+
+        .container {
+            position:relative;
+            height:100vh;
+            width:100%;
+        }
+
+            .container a,
+            .container p {
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .container a {top:27vh;}
+            .container a:active {transform:translateX(-50%) scale(0.9);}
+
+        img {
+            height:40vh;
+            width:auto;
+            transition: transform 0.4s ease;
+        }
+
+            img:hover {transform: scale(1.08);}
+
+        p {
+            font-size: 4vh;
+            font-weight:500;
+            position:absolute;
+            bottom:25vh;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+        <a href="letter.html"><img src="envelope.png"></a>
+        <p>open me!</p>
+    </div>
+
+</body>
+</html>
